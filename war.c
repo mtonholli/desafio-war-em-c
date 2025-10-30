@@ -3,7 +3,7 @@
 
 /*
     Programa: Cadastro de Territorios
-    Autor: (Seu nome)
+    Autor: Matheus Tonholli
     Descricao:
         Este programa cadastra 5 territorios, armazenando nome, cor do exercito e
         quantidade de tropas em uma estrutura (struct). Apos o cadastro, exibe os
